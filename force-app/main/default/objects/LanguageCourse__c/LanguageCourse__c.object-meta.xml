@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject>
+    <pluralLabel>Language Courses</pluralLabel>
+    <fullName>LanguageCourse__c</fullName>
+    <description>各種言語コースを管理するオブジェクト</description>
+    <nameField>
+        <label>Language Course Name</label>
+        <type>Text</type>
+    </nameField>
+    <enableBulkApi>true</enableBulkApi>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+    <enableHistory>false</enableHistory>
+    <enableActivities>true</enableActivities>
+    <enableSearch>true</enableSearch>
+    <enableFeeds>true</enableFeeds>
+    <enableReports>true</enableReports>
+    <sharingModel>ReadWrite</sharingModel>
+    <label>Language Course</label>
+    <deploymentStatus>Deployed</deploymentStatus>
+</CustomObject>
